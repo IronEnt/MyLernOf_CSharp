@@ -1,23 +1,8 @@
-﻿Random random = new Random();
-int[] arr = Enumerable.Range(1, 100).ToArray();
-int number = random.Next(arr.Length);
+﻿Console.OutputEncoding = System.Text.Encoding.UTF8;
+Console.InputEncoding = System.Text.Encoding.UTF8;
 
-while (true)
+for (int i = 0; i <= 10000; i++)
 {
-    Console.WriteLine("Угадай число, которое загадал компьютер! напиши число от 1 до 100");
-    int player = int.Parse(Console.ReadLine());
-
-    if (player > number)
-    {
-        Console.WriteLine("Загаданное число меньше");
-    }
-    else if (player < number)
-    {
-        Console.WriteLine("Загаданное число больше");
-    }
-    else
-    {
-        Console.WriteLine($"Вы угадали, было загадано чилсо {number}");
-        break;
-    }
+    string emoji = char.ConvertFromUtf32(0x1f600 + i);
+    Console.WriteLine(emoji);
 }
